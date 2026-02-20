@@ -4,8 +4,18 @@
   "private": true,
   "main": "src/index.ts",
   "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
   "scripts": {
     "build": "tsc",
     "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@kudosswap/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.33",
+    "typescript": "^5"
   }
 }

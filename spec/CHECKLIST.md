@@ -10,10 +10,10 @@
 - [x] Initialize monorepo with pnpm workspaces
 - [x] Configure Turborepo (`turbo.json`)
 - [x] Create `packages/types` shared TypeScript types
-- [ ] Create `packages/config` shared chain + token configs
-- [ ] Set up root ESLint, Prettier, `.editorconfig`
-- [ ] Set up `.env.example` files for each workspace
-- [ ] Initialize git repo + `.gitignore`
+- [x] Create `packages/config` shared chain + token configs
+- [x] Set up root ESLint, Prettier, `.editorconfig`
+- [x] Set up `.env.example` files for each workspace
+- [x] Initialize git repo + `.gitignore`
 - [ ] Create `docker-compose.yml` (Postgres, Redis)
 
 ### 1.2 CI/CD
